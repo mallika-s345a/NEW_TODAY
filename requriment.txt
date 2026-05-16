@@ -1,0 +1,5 @@
+flask
+langchain
+langchain-groq
+requests
+python-dotenv
